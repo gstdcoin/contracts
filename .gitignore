@@ -4,6 +4,15 @@ dist/
 .env
 .env.*
 !.env.example
+
+# Deployment secrets. deployer.json was committed historically; that key MUST stay
+# rotated and must never be re-added.
+deployer.json
+deployer*.json
+*.keystore
+*.pem
+*.key
+wallets/
 .tonconnect-session.json
 *.js.map
 node_modules/
