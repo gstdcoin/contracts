@@ -47,7 +47,7 @@
     "overrides": {
         "picomatch": "$picomatch",
         "glob@>=9.0.0 <14.0.2": "14.0.6",
-        "minimatch@>=7.0.0 <11.0.1": "11.0.1",
+        "minimatch@>=7.0.0 <11.0.13": "11.0.12",
         "zod": "^4.6.7",
         "protobufjs": "^7.6.6"
     },
